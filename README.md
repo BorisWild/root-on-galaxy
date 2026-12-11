@@ -1,7 +1,7 @@
 # Root на Galaxy A03s (SM-A035F) при неактивной FRP
 
 Полный цикл: разблокировка загрузчика → патч `boot.img` Magisk-ом → прошивка → проверка.
-Всё делалось с Linux (Ubuntu 24.04) по USB, без Windows/Odin, через OpenCode и Qwen 4 35B A3B (local). Consumed 180k tokens.
+Всё делалось с Linux (Ubuntu 24.04) по USB, без Windows/Odin, через OpenCode и **Qwen 4 35B A3B (local)**. Consumed 180k tokens.
 
 Устройство: **Samsung Galaxy A03s (SM-A035F/DS)**, Android 13, сборка `SM-A035FXXU4CWI1`, CSC `SER`.
 
